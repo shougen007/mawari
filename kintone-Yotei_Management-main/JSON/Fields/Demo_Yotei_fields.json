@@ -1,0 +1,2384 @@
+{
+    "特記事項_印刷用2": {
+        "type": "MULTI_LINE_TEXT",
+        "code": "特記事項_印刷用2",
+        "label": "特記事項",
+        "noLabel": false,
+        "required": false,
+        "defaultValue": ""
+    },
+    "レコード番号": {
+        "type": "RECORD_NUMBER",
+        "code": "レコード番号",
+        "label": "レコード番号",
+        "noLabel": false
+    },
+    "特記事項_印刷用1": {
+        "type": "MULTI_LINE_TEXT",
+        "code": "特記事項_印刷用1",
+        "label": "特記事項",
+        "noLabel": false,
+        "required": false,
+        "defaultValue": ""
+    },
+    "病院名2": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "病院名2",
+        "label": "病院名",
+        "noLabel": true,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": "医療法人デモ会　デモ病院"
+    },
+    "Sex_Cor_Nyuin": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "Sex_Cor_Nyuin",
+        "label": "性別_入院用",
+        "noLabel": false,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": ""
+    },
+    "病院名1": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "病院名1",
+        "label": "病院名",
+        "noLabel": true,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": "医療法人デモ会　デモ病院"
+    },
+    "ID_Cor_Nyuin": {
+        "type": "NUMBER",
+        "code": "ID_Cor_Nyuin",
+        "label": "患者ID_入院用",
+        "noLabel": false,
+        "required": false,
+        "minValue": "",
+        "maxValue": "",
+        "digit": false,
+        "unique": false,
+        "defaultValue": "",
+        "displayScale": "",
+        "unit": "",
+        "unitPosition": "BEFORE"
+    },
+    "ステータス": {
+        "type": "STATUS",
+        "code": "ステータス",
+        "label": "ステータス",
+        "enabled": false
+    },
+    "meiboアプリID_Auto": {
+        "type": "NUMBER",
+        "code": "meiboアプリID_Auto",
+        "label": "meiboアプリID(自動入力)",
+        "noLabel": false,
+        "required": false,
+        "minValue": "",
+        "maxValue": "",
+        "digit": false,
+        "unique": false,
+        "defaultValue": "",
+        "displayScale": "",
+        "unit": "",
+        "unitPosition": "BEFORE"
+    },
+    "連絡先_Tel": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "連絡先_Tel",
+        "label": "連絡先_Tel",
+        "noLabel": false,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": ""
+    },
+    "事由": {
+        "type": "DROP_DOWN",
+        "code": "事由",
+        "label": "事由",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "重症の為": {
+                "label": "重症の為",
+                "index": "1"
+            },
+            "入院時の分": {
+                "label": "入院時の分",
+                "index": "0"
+            },
+            "家族の希望": {
+                "label": "家族の希望",
+                "index": "2"
+            },
+            "その他": {
+                "label": "その他",
+                "index": "3"
+            }
+        },
+        "defaultValue": ""
+    },
+    "カテゴリー": {
+        "type": "CATEGORY",
+        "code": "カテゴリー",
+        "label": "カテゴリー",
+        "enabled": false
+    },
+    "検査結果_コロナインフル同時検査": {
+        "type": "DROP_DOWN",
+        "code": "検査結果_コロナインフル同時検査",
+        "label": "検査結果_コロナ・インフル同時検査",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "コロナ：陰性、インフル：陽性": {
+                "label": "コロナ：陰性、インフル：陽性",
+                "index": "1"
+            },
+            "コロナ：陰性、インフル：陰性": {
+                "label": "コロナ：陰性、インフル：陰性",
+                "index": "0"
+            },
+            "コロナ：陽性、インフル：陰性": {
+                "label": "コロナ：陽性、インフル：陰性",
+                "index": "2"
+            },
+            "コロナ：陽性、インフル：陽性": {
+                "label": "コロナ：陽性、インフル：陽性",
+                "index": "3"
+            },
+            "実施できなかった": {
+                "label": "実施できなかった",
+                "index": "4"
+            }
+        },
+        "defaultValue": ""
+    },
+    "検査月": {
+        "type": "DROP_DOWN",
+        "code": "検査月",
+        "label": "検査月",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "1": {
+                "label": "1",
+                "index": "0"
+            },
+            "2": {
+                "label": "2",
+                "index": "1"
+            },
+            "3": {
+                "label": "3",
+                "index": "2"
+            },
+            "4": {
+                "label": "4",
+                "index": "3"
+            },
+            "5": {
+                "label": "5",
+                "index": "4"
+            },
+            "6": {
+                "label": "6",
+                "index": "5"
+            },
+            "7": {
+                "label": "7",
+                "index": "6"
+            },
+            "8": {
+                "label": "8",
+                "index": "7"
+            },
+            "9": {
+                "label": "9",
+                "index": "8"
+            },
+            "10": {
+                "label": "10",
+                "index": "9"
+            },
+            "11": {
+                "label": "11",
+                "index": "10"
+            },
+            "12": {
+                "label": "12",
+                "index": "11"
+            }
+        },
+        "defaultValue": ""
+    },
+    "ID_Cor_Gairai": {
+        "type": "NUMBER",
+        "code": "ID_Cor_Gairai",
+        "label": "患者ID_外来用",
+        "noLabel": false,
+        "required": false,
+        "minValue": "",
+        "maxValue": "",
+        "digit": false,
+        "unique": false,
+        "defaultValue": "",
+        "displayScale": "",
+        "unit": "",
+        "unitPosition": "BEFORE"
+    },
+    "特記事項_上下部内視鏡検査": {
+        "type": "MULTI_SELECT",
+        "code": "特記事項_上下部内視鏡検査",
+        "label": "特記事項_上下部内視鏡検査 (複数選択可)",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "大腸カメラ（パナソニック）": {
+                "label": "大腸カメラ（パナソニック）",
+                "index": "0"
+            },
+            "☆門真市胃がん検診☆": {
+                "label": "☆門真市胃がん検診☆",
+                "index": "1"
+            }
+        },
+        "defaultValue": []
+    },
+    "Contract_Title": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "Contract_Title",
+        "label": "契約タイトル",
+        "noLabel": false,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": ""
+    },
+    "この患者の今後の検査一覧": {
+        "type": "REFERENCE_TABLE",
+        "code": "この患者の今後の検査一覧",
+        "label": "この患者の今後の検査一覧",
+        "noLabel": false,
+        "referenceTable": {
+            "relatedApp": {
+                "app": "245",
+                "code": ""
+            },
+            "condition": {
+                "field": "ID_Cor",
+                "relatedField": "ID_Cor"
+            },
+            "filterCond": "実施日 >= TODAY()",
+            "displayFields": [
+                "ID_Cor",
+                "Name_Kanji_Cor",
+                "実施日",
+                "検査項目1",
+                "内容"
+            ],
+            "sort": "実施日 asc",
+            "size": "30"
+        }
+    },
+    "Sex_Cor": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "Sex_Cor",
+        "label": "性別",
+        "noLabel": false,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": ""
+    },
+    "検査項目_一括": {
+        "type": "DROP_DOWN",
+        "code": "検査項目_一括",
+        "label": "検査項目_(一括)",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "心電図": {
+                "label": "心電図",
+                "index": "6"
+            },
+            "インフルエンザ_抗原検査": {
+                "label": "インフルエンザ_抗原検査",
+                "index": "3"
+            },
+            "ポータブルレントゲン": {
+                "label": "ポータブルレントゲン",
+                "index": "8"
+            },
+            "コロナ_抗原検査": {
+                "label": "コロナ_抗原検査",
+                "index": "2"
+            },
+            "ABI": {
+                "label": "ABI",
+                "index": "7"
+            },
+            "コロナ_PCR検査": {
+                "label": "コロナ_PCR検査",
+                "index": "0"
+            },
+            "コロナ・インフルエンザ_抗原同時検査": {
+                "label": "コロナ・インフルエンザ_抗原同時検査",
+                "index": "1"
+            },
+            "コロナ_ワクチン2回目": {
+                "label": "コロナ_ワクチン2回目",
+                "index": "5"
+            },
+            "コロナ_ワクチン1回目": {
+                "label": "コロナ_ワクチン1回目",
+                "index": "4"
+            }
+        },
+        "defaultValue": ""
+    },
+    "イーウェルの項目": {
+        "type": "DROP_DOWN",
+        "code": "イーウェルの項目",
+        "label": "イーウェルの項目",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "イーウェル一般健診B1（便潜血検査あり）": {
+                "label": "イーウェル一般健診B1（便潜血検査あり）",
+                "index": "7"
+            },
+            "イーウェル一般健診B2（便潜血検査なし）": {
+                "label": "イーウェル一般健診B2（便潜血検査なし）",
+                "index": "8"
+            },
+            "イーウェル生活習慣病健診1（腹部エコーあり）": {
+                "label": "イーウェル生活習慣病健診1（腹部エコーあり）",
+                "index": "9"
+            },
+            "イーウェル生活習慣病健診2（腹部エコーなし）": {
+                "label": "イーウェル生活習慣病健診2（腹部エコーなし）",
+                "index": "10"
+            },
+            "イーウェル特定健診": {
+                "label": "イーウェル特定健診",
+                "index": "4"
+            },
+            "イーウェル深夜健診": {
+                "label": "イーウェル深夜健診",
+                "index": "0"
+            },
+            "イーウェル人間ドックA（日帰りベーシック）": {
+                "label": "イーウェル人間ドックA（日帰りベーシック）",
+                "index": "11"
+            },
+            "イーウェル一般健診A1（便潜血検査あり）": {
+                "label": "イーウェル一般健診A1（便潜血検査あり）",
+                "index": "5"
+            },
+            "イーウェル一般健診A2（便潜血検査なし）": {
+                "label": "イーウェル一般健診A2（便潜血検査なし）",
+                "index": "6"
+            },
+            "イーウェル法定健診A": {
+                "label": "イーウェル法定健診A",
+                "index": "1"
+            },
+            "イーウェル法定健診B": {
+                "label": "イーウェル法定健診B",
+                "index": "2"
+            },
+            "イーウェル法定健診C": {
+                "label": "イーウェル法定健診C",
+                "index": "3"
+            }
+        },
+        "defaultValue": ""
+    },
+    "検査結果の通知方法": {
+        "type": "DROP_DOWN",
+        "code": "検査結果の通知方法",
+        "label": "検査結果の通知方法",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "当日窓口お渡し": {
+                "label": "当日窓口お渡し",
+                "index": "0"
+            },
+            "後日結果説明": {
+                "label": "後日結果説明",
+                "index": "3"
+            },
+            "後日窓口お渡し": {
+                "label": "後日窓口お渡し",
+                "index": "1"
+            },
+            "後日郵送": {
+                "label": "後日郵送",
+                "index": "2"
+            }
+        },
+        "defaultValue": ""
+    },
+    "概要": {
+        "type": "MULTI_LINE_TEXT",
+        "code": "概要",
+        "label": "概要",
+        "noLabel": true,
+        "required": false,
+        "defaultValue": ""
+    },
+    "患者ID検索": {
+        "type": "NUMBER",
+        "code": "患者ID検索",
+        "label": "患者ID検索(入院)",
+        "noLabel": false,
+        "required": false,
+        "lookup": {
+            "relatedApp": {
+                "app": "240",
+                "code": ""
+            },
+            "relatedKeyField": "ID_Cor",
+            "fieldMappings": [
+                {
+                    "field": "入退院アプリID_Auto_患者IDサーチ",
+                    "relatedField": "レコード番号"
+                }
+            ],
+            "lookupPickerFields": [
+                "レコード番号",
+                "ID_Cor",
+                "Name_Kanji_Cor",
+                "Name_Kana_Cor",
+                "BirthDay_Cor",
+                "InDay1",
+                "OutDay1"
+            ],
+            "filterCond": "ステータス in (\"入院 (入院決定)\", \"検査入院\")",
+            "sort": "レコード番号 desc"
+        }
+    },
+    "InDay1": {
+        "type": "DATETIME",
+        "code": "InDay1",
+        "label": "入院日時",
+        "noLabel": false,
+        "required": false,
+        "unique": false,
+        "defaultValue": "",
+        "defaultNowValue": false
+    },
+    "身長": {
+        "type": "NUMBER",
+        "code": "身長",
+        "label": "身長",
+        "noLabel": false,
+        "required": false,
+        "minValue": "",
+        "maxValue": "",
+        "digit": false,
+        "unique": false,
+        "defaultValue": "",
+        "displayScale": "",
+        "unit": "cm",
+        "unitPosition": "AFTER"
+    },
+    "meiboアプリID_Auto_患者IDサーチ": {
+        "type": "NUMBER",
+        "code": "meiboアプリID_Auto_患者IDサーチ",
+        "label": "meiboアプリID(自動入力_患者IDサーチ)",
+        "noLabel": false,
+        "required": false,
+        "minValue": "",
+        "maxValue": "",
+        "digit": false,
+        "unique": false,
+        "defaultValue": "",
+        "displayScale": "",
+        "unit": "",
+        "unitPosition": "BEFORE"
+    },
+    "ID_Cor": {
+        "type": "NUMBER",
+        "code": "ID_Cor",
+        "label": "患者ID",
+        "noLabel": false,
+        "required": false,
+        "minValue": "",
+        "maxValue": "",
+        "digit": false,
+        "unique": false,
+        "defaultValue": "",
+        "displayScale": "",
+        "unit": "",
+        "unitPosition": "BEFORE"
+    },
+    "予約枠ID": {
+        "type": "NUMBER",
+        "code": "予約枠ID",
+        "label": "予約枠ID",
+        "noLabel": false,
+        "required": false,
+        "minValue": "",
+        "maxValue": "",
+        "digit": false,
+        "unique": false,
+        "defaultValue": "",
+        "displayScale": "",
+        "unit": "",
+        "unitPosition": "BEFORE"
+    },
+    "協会けんぽの項目": {
+        "type": "DROP_DOWN",
+        "code": "協会けんぽの項目",
+        "label": "協会けんぽの項目",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "胸部レントゲン+胃バリウム": {
+                "label": "胸部レントゲン+胃バリウム",
+                "index": "0"
+            },
+            "胸部レントゲン＋胃カメラ": {
+                "label": "胸部レントゲン＋胃カメラ",
+                "index": "1"
+            },
+            "胃カメラ": {
+                "label": "胃カメラ",
+                "index": "4"
+            },
+            "上記いずれも無し": {
+                "label": "上記いずれも無し",
+                "index": "5"
+            },
+            "胸部レントゲン": {
+                "label": "胸部レントゲン",
+                "index": "2"
+            },
+            "胃バリウム": {
+                "label": "胃バリウム",
+                "index": "3"
+            }
+        },
+        "defaultValue": ""
+    },
+    "IC後フィードバック": {
+        "type": "MULTI_LINE_TEXT",
+        "code": "IC後フィードバック",
+        "label": "IC後フィードバック",
+        "noLabel": false,
+        "required": false,
+        "defaultValue": ""
+    },
+    "特記事項_CT": {
+        "type": "MULTI_SELECT",
+        "code": "特記事項_CT",
+        "label": "特記事項_CT (複数選択可)",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "当日検査前の食事制限はございません。": {
+                "label": "当日検査前の食事制限はございません。",
+                "index": "1"
+            },
+            "午前8時までにペットボトル１本（500ｍｌ程度）お飲みください。": {
+                "label": "午前8時までにペットボトル１本（500ｍｌ程度）お飲みください。",
+                "index": "2"
+            },
+            "当日朝絶食で来院ください。水・お茶は飲んでOK。": {
+                "label": "当日朝絶食で来院ください。水・お茶は飲んでOK。",
+                "index": "0"
+            }
+        },
+        "defaultValue": []
+    },
+    "タイトル": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "タイトル",
+        "label": "タイトル",
+        "noLabel": false,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": ""
+    },
+    "入退院アプリID_Auto_患者IDサーチ": {
+        "type": "NUMBER",
+        "code": "入退院アプリID_Auto_患者IDサーチ",
+        "label": "入退院アプリID(自動入力_患者IDサーチ)",
+        "noLabel": false,
+        "required": false,
+        "minValue": "",
+        "maxValue": "",
+        "digit": false,
+        "unique": false,
+        "defaultValue": "",
+        "displayScale": "",
+        "unit": "",
+        "unitPosition": "BEFORE"
+    },
+    "外来or入院": {
+        "type": "DROP_DOWN",
+        "code": "外来or入院",
+        "label": "外来 or 入院",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "外来": {
+                "label": "外来",
+                "index": "0"
+            },
+            "入院": {
+                "label": "入院",
+                "index": "1"
+            }
+        },
+        "defaultValue": ""
+    },
+    "OutDay1": {
+        "type": "DATETIME",
+        "code": "OutDay1",
+        "label": "退院日時",
+        "noLabel": false,
+        "required": false,
+        "unique": false,
+        "defaultValue": "",
+        "defaultNowValue": false
+    },
+    "BirthDay_Cor_Gairai": {
+        "type": "DATE",
+        "code": "BirthDay_Cor_Gairai",
+        "label": "生年月日_外来用",
+        "noLabel": false,
+        "required": false,
+        "unique": false,
+        "defaultValue": "",
+        "defaultNowValue": false
+    },
+    "作成モード": {
+        "type": "DROP_DOWN",
+        "code": "作成モード",
+        "label": "作成モード",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "レコードを1つ作成": {
+                "label": "レコードを1つ作成",
+                "index": "0"
+            },
+            "一括作成 (ノルマ確認)": {
+                "label": "一括作成 (ノルマ確認)",
+                "index": "1"
+            }
+        },
+        "defaultValue": ""
+    },
+    "検査年": {
+        "type": "DROP_DOWN",
+        "code": "検査年",
+        "label": "検査年",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "2025": {
+                "label": "2025",
+                "index": "0"
+            },
+            "2026": {
+                "label": "2026",
+                "index": "1"
+            },
+            "2027": {
+                "label": "2027",
+                "index": "2"
+            },
+            "2028": {
+                "label": "2028",
+                "index": "3"
+            },
+            "2029": {
+                "label": "2029",
+                "index": "4"
+            },
+            "2030": {
+                "label": "2030",
+                "index": "5"
+            }
+        },
+        "defaultValue": ""
+    },
+    "作成者": {
+        "type": "CREATOR",
+        "code": "作成者",
+        "label": "作成者",
+        "noLabel": false
+    },
+    "健診の項目": {
+        "type": "DROP_DOWN",
+        "code": "健診の項目",
+        "label": "健診の項目",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "正幸会健診": {
+                "label": "正幸会健診",
+                "index": "0"
+            },
+            "ウェルネス": {
+                "label": "ウェルネス",
+                "index": "2"
+            },
+            "イーウェル": {
+                "label": "イーウェル",
+                "index": "3"
+            },
+            "門真市": {
+                "label": "門真市",
+                "index": "4"
+            },
+            "ベネフィットワン": {
+                "label": "ベネフィットワン",
+                "index": "1"
+            },
+            "協会けんぽ": {
+                "label": "協会けんぽ",
+                "index": "5"
+            }
+        },
+        "defaultValue": ""
+    },
+    "Age_Cor2_Gairai": {
+        "type": "NUMBER",
+        "code": "Age_Cor2_Gairai",
+        "label": "年齢_外来用",
+        "noLabel": false,
+        "required": false,
+        "minValue": "",
+        "maxValue": "",
+        "digit": false,
+        "unique": false,
+        "defaultValue": "",
+        "displayScale": "",
+        "unit": "歳",
+        "unitPosition": "AFTER"
+    },
+    "更新日時": {
+        "type": "UPDATED_TIME",
+        "code": "更新日時",
+        "label": "更新日時",
+        "noLabel": false
+    },
+    "Age_Cor2": {
+        "type": "NUMBER",
+        "code": "Age_Cor2",
+        "label": "年齢",
+        "noLabel": false,
+        "required": false,
+        "minValue": "",
+        "maxValue": "",
+        "digit": false,
+        "unique": false,
+        "defaultValue": "",
+        "displayScale": "",
+        "unit": "歳",
+        "unitPosition": "AFTER"
+    },
+    "内視鏡の項目": {
+        "type": "DROP_DOWN",
+        "code": "内視鏡の項目",
+        "label": "内視鏡の項目",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "経鼻カメラ": {
+                "label": "経鼻カメラ",
+                "index": "2"
+            },
+            "胃カメラ": {
+                "label": "胃カメラ",
+                "index": "0"
+            },
+            "大腸カメラ": {
+                "label": "大腸カメラ",
+                "index": "1"
+            }
+        },
+        "defaultValue": ""
+    },
+    "Name_Kana_Cor_Nyuin": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "Name_Kana_Cor_Nyuin",
+        "label": "カナ_入院用",
+        "noLabel": false,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": ""
+    },
+    "特記事項_発熱外来": {
+        "type": "MULTI_SELECT",
+        "code": "特記事項_発熱外来",
+        "label": "特記事項_発熱外来 (複数選択可)",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "上気道": {
+                "label": "上気道",
+                "index": "1"
+            },
+            "車": {
+                "label": "車",
+                "index": "0"
+            },
+            "カロナール": {
+                "label": "カロナール",
+                "index": "3"
+            },
+            "インフル": {
+                "label": "インフル",
+                "index": "2"
+            }
+        },
+        "defaultValue": []
+    },
+    "Status1": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "Status1",
+        "label": "ステータス",
+        "noLabel": false,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": ""
+    },
+    "実施状況": {
+        "type": "DROP_DOWN",
+        "code": "実施状況",
+        "label": "実施状況",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "拒否": {
+                "label": "拒否",
+                "index": "1"
+            },
+            "電話が繋がらなかった": {
+                "label": "電話が繋がらなかった",
+                "index": "3"
+            },
+            "実施できなかった": {
+                "label": "実施できなかった",
+                "index": "2"
+            },
+            "実施済": {
+                "label": "実施済",
+                "index": "0"
+            }
+        },
+        "defaultValue": ""
+    },
+    "備考": {
+        "type": "MULTI_LINE_TEXT",
+        "code": "備考",
+        "label": "備考",
+        "noLabel": false,
+        "required": false,
+        "defaultValue": ""
+    },
+    "開始時刻": {
+        "type": "TIME",
+        "code": "開始時刻",
+        "label": "開始時刻",
+        "noLabel": false,
+        "required": false,
+        "defaultValue": "",
+        "defaultNowValue": false
+    },
+    "Name_Kana_Cor": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "Name_Kana_Cor",
+        "label": "カナ",
+        "noLabel": false,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": ""
+    },
+    "特記事項_尿素呼気試験": {
+        "type": "MULTI_SELECT",
+        "code": "特記事項_尿素呼気試験",
+        "label": "特記事項_尿素呼気試験 (複数選択可)",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "当日は検査時間の5分前までにお越しください。結果説明は翌週以降にお越しください。": {
+                "label": "当日は検査時間の5分前までにお越しください。結果説明は翌週以降にお越しください。",
+                "index": "1"
+            },
+            "当日朝絶食で来院ください。水・お茶は飲んでOK。": {
+                "label": "当日朝絶食で来院ください。水・お茶は飲んでOK。",
+                "index": "0"
+            }
+        },
+        "defaultValue": []
+    },
+    "Number_of_reservation": {
+        "type": "NUMBER",
+        "code": "Number_of_reservation",
+        "label": "これまでの予約回数",
+        "noLabel": false,
+        "required": false,
+        "minValue": "0",
+        "maxValue": "",
+        "digit": false,
+        "unique": false,
+        "defaultValue": "",
+        "displayScale": "0",
+        "unit": "回",
+        "unitPosition": "AFTER"
+    },
+    "保険証_医療証": {
+        "type": "FILE",
+        "code": "保険証_医療証",
+        "label": "保険証_医療証",
+        "noLabel": false,
+        "required": false,
+        "thumbnailSize": "150"
+    },
+    "Number_of_reservation_new": {
+        "type": "CALC",
+        "code": "Number_of_reservation_new",
+        "label": "今回の予約回数",
+        "noLabel": false,
+        "required": false,
+        "expression": "Number_of_reservation + 1",
+        "format": "NUMBER",
+        "displayScale": "0",
+        "hideExpression": true,
+        "unit": "回目",
+        "unitPosition": "AFTER"
+    },
+    "外来診察の項目": {
+        "type": "DROP_DOWN",
+        "code": "外来診察の項目",
+        "label": "外来診察の項目",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "PSG検査 結果説明": {
+                "label": "PSG検査 結果説明",
+                "index": "3"
+            },
+            "エコー 結果説明": {
+                "label": "エコー 結果説明",
+                "index": "6"
+            },
+            "CT 結果説明": {
+                "label": "CT 結果説明",
+                "index": "0"
+            },
+            "CT・内視鏡 結果説明": {
+                "label": "CT・内視鏡 結果説明",
+                "index": "2"
+            },
+            "血液検査 結果説明": {
+                "label": "血液検査 結果説明",
+                "index": "5"
+            },
+            "ホルター検査 結果説明": {
+                "label": "ホルター検査 結果説明",
+                "index": "4"
+            },
+            "内視鏡 結果説明": {
+                "label": "内視鏡 結果説明",
+                "index": "1"
+            }
+        },
+        "defaultValue": ""
+    },
+    "Contract_ID": {
+        "type": "NUMBER",
+        "code": "Contract_ID",
+        "label": "契約ID",
+        "noLabel": false,
+        "required": false,
+        "minValue": "",
+        "maxValue": "",
+        "digit": false,
+        "unique": false,
+        "defaultValue": "",
+        "displayScale": "",
+        "unit": "",
+        "unitPosition": "BEFORE"
+    },
+    "特記事項_協会けんぽ": {
+        "type": "MULTI_SELECT",
+        "code": "特記事項_協会けんぽ",
+        "label": "特記事項_協会けんぽ追加項目 (複数選択可)",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "眼底検査": {
+                "label": "眼底検査",
+                "index": "0"
+            },
+            "HCV抗体・HBs抗原": {
+                "label": "HCV抗体・HBs抗原",
+                "index": "4"
+            },
+            "付加検診": {
+                "label": "付加検診",
+                "index": "1"
+            },
+            "乳がん検診": {
+                "label": "乳がん検診",
+                "index": "2"
+            },
+            "HCV核酸増幅検査": {
+                "label": "HCV核酸増幅検査",
+                "index": "5"
+            },
+            "子宮頸がん検診": {
+                "label": "子宮頸がん検診",
+                "index": "3"
+            }
+        },
+        "defaultValue": []
+    },
+    "Name_Kanji_Cor_Nyuin": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "Name_Kanji_Cor_Nyuin",
+        "label": "氏名_入院用",
+        "noLabel": false,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": ""
+    },
+    "Sex_Cor_Gairai": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "Sex_Cor_Gairai",
+        "label": "性別_外来用",
+        "noLabel": false,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": ""
+    },
+    "IDルックアップ_外来用": {
+        "type": "NUMBER",
+        "code": "IDルックアップ_外来用",
+        "label": "患者名簿アプリとIDでリンク",
+        "noLabel": false,
+        "required": false,
+        "lookup": {
+            "relatedApp": {
+                "app": "242",
+                "code": ""
+            },
+            "relatedKeyField": "レコード番号",
+            "fieldMappings": [
+                {
+                    "field": "ID_Cor_Gairai",
+                    "relatedField": "Pt_ID"
+                },
+                {
+                    "field": "Name_Kanji_Cor_Gairai",
+                    "relatedField": "Pt_Name"
+                },
+                {
+                    "field": "Name_Kana_Cor_Gairai",
+                    "relatedField": "Pt_Kana"
+                },
+                {
+                    "field": "Sex_Cor_Gairai",
+                    "relatedField": "Pt_Sex_Kanji"
+                },
+                {
+                    "field": "Age_Cor2_Gairai",
+                    "relatedField": "Pt_Age"
+                },
+                {
+                    "field": "BirthDay_Cor_Gairai",
+                    "relatedField": "Pt_Birthday"
+                }
+            ],
+            "lookupPickerFields": [
+                "Pt_ID",
+                "Pt_Name",
+                "Pt_Kana",
+                "Pt_Age"
+            ],
+            "filterCond": "",
+            "sort": "レコード番号 desc"
+        }
+    },
+    "IDルックアップ": {
+        "type": "NUMBER",
+        "code": "IDルックアップ",
+        "label": "入退院アプリとIDでリンク",
+        "noLabel": false,
+        "required": false,
+        "lookup": {
+            "relatedApp": {
+                "app": "240",
+                "code": ""
+            },
+            "relatedKeyField": "レコード番号",
+            "fieldMappings": [
+                {
+                    "field": "体重",
+                    "relatedField": "体重"
+                },
+                {
+                    "field": "OutDay1",
+                    "relatedField": "OutDay1"
+                },
+                {
+                    "field": "InDay1",
+                    "relatedField": "InDay1"
+                },
+                {
+                    "field": "身長",
+                    "relatedField": "身長"
+                },
+                {
+                    "field": "RoomNo_Cor",
+                    "relatedField": "RoomNo_Cor"
+                },
+                {
+                    "field": "病名",
+                    "relatedField": "病名"
+                },
+                {
+                    "field": "Zenjitsu1",
+                    "relatedField": "Zenjitsu1"
+                },
+                {
+                    "field": "ID_Cor_Nyuin",
+                    "relatedField": "ID_Cor"
+                },
+                {
+                    "field": "Name_Kanji_Cor_Nyuin",
+                    "relatedField": "Name_Kanji_Cor"
+                },
+                {
+                    "field": "Name_Kana_Cor_Nyuin",
+                    "relatedField": "Name_Kana_Cor"
+                },
+                {
+                    "field": "Sex_Cor_Nyuin",
+                    "relatedField": "Sex_Cor"
+                },
+                {
+                    "field": "Age_Cor2_Nyuin",
+                    "relatedField": "Age_Cor2"
+                },
+                {
+                    "field": "BirthDay_Cor_Nyuin",
+                    "relatedField": "BirthDay_Cor"
+                }
+            ],
+            "lookupPickerFields": [
+                "ID_Cor",
+                "Name_Kanji1",
+                "Name_Kana1",
+                "Age1",
+                "Sex1",
+                "InDay1",
+                "OutDay1"
+            ],
+            "filterCond": "",
+            "sort": "レコード番号 desc"
+        }
+    },
+    "ウェルネスの項目": {
+        "type": "DROP_DOWN",
+        "code": "ウェルネスの項目",
+        "label": "ウェルネスの項目",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "総合健診A": {
+                "label": "総合健診A",
+                "index": "9"
+            },
+            "定期健診A": {
+                "label": "定期健診A",
+                "index": "2"
+            },
+            "一般健診A": {
+                "label": "一般健診A",
+                "index": "6"
+            },
+            "総合健診B": {
+                "label": "総合健診B",
+                "index": "10"
+            },
+            "一般健診B": {
+                "label": "一般健診B",
+                "index": "7"
+            },
+            "一般健診C": {
+                "label": "一般健診C",
+                "index": "8"
+            },
+            "特定健診A": {
+                "label": "特定健診A",
+                "index": "0"
+            },
+            "定期健診D": {
+                "label": "定期健診D",
+                "index": "5"
+            },
+            "定期健診C": {
+                "label": "定期健診C",
+                "index": "4"
+            },
+            "定期健診B": {
+                "label": "定期健診B",
+                "index": "3"
+            },
+            "特定健診B": {
+                "label": "特定健診B",
+                "index": "1"
+            },
+            "WCCドック": {
+                "label": "WCCドック",
+                "index": "11"
+            }
+        },
+        "defaultValue": ""
+    },
+    "特記事項_各種超音波外来": {
+        "type": "MULTI_SELECT",
+        "code": "特記事項_各種超音波外来",
+        "label": "特記事項_各種超音波外来(複数選択可)",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "当日は検査時間の5分前までにお越しください。結果説明は翌週以降にお越しください。": {
+                "label": "当日は検査時間の5分前までにお越しください。結果説明は翌週以降にお越しください。",
+                "index": "1"
+            },
+            "当日朝絶食で来院ください。水・お茶は飲んでOK。": {
+                "label": "当日朝絶食で来院ください。水・お茶は飲んでOK。",
+                "index": "0"
+            },
+            "午後から検査の方、朝は軽食、昼から絶食、水・お茶はOK": {
+                "label": "午後から検査の方、朝は軽食、昼から絶食、水・お茶はOK",
+                "index": "2"
+            }
+        },
+        "defaultValue": []
+    },
+    "終了時刻": {
+        "type": "TIME",
+        "code": "終了時刻",
+        "label": "終了時刻",
+        "noLabel": false,
+        "required": false,
+        "defaultValue": "",
+        "defaultNowValue": false
+    },
+    "作業者": {
+        "type": "STATUS_ASSIGNEE",
+        "code": "作業者",
+        "label": "作業者",
+        "enabled": false
+    },
+    "カナ検索": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "カナ検索",
+        "label": "患者カナ検索(入院)",
+        "noLabel": false,
+        "required": false,
+        "lookup": {
+            "relatedApp": {
+                "app": "240",
+                "code": ""
+            },
+            "relatedKeyField": "Name_Kana_Cor",
+            "fieldMappings": [
+                {
+                    "field": "入退院アプリID_Auto",
+                    "relatedField": "レコード番号"
+                }
+            ],
+            "lookupPickerFields": [
+                "レコード番号",
+                "ID_Cor",
+                "Name_Kanji_Cor",
+                "Name_Kana_Cor",
+                "BirthDay_Cor",
+                "InDay1",
+                "OutDay1"
+            ],
+            "filterCond": "ステータス in (\"入院 (入院決定)\", \"検査入院\")",
+            "sort": "レコード番号 desc"
+        }
+    },
+    "QR_image": {
+        "type": "FILE",
+        "code": "QR_image",
+        "label": "QR_image",
+        "noLabel": true,
+        "required": false,
+        "thumbnailSize": "150"
+    },
+    "超音波の項目": {
+        "type": "DROP_DOWN",
+        "code": "超音波の項目",
+        "label": "超音波の項目",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "腹部超音波": {
+                "label": "腹部超音波",
+                "index": "0"
+            },
+            "頸動脈超音波": {
+                "label": "頸動脈超音波",
+                "index": "3"
+            },
+            "体表超音波": {
+                "label": "体表超音波",
+                "index": "4"
+            },
+            "心臓超音波": {
+                "label": "心臓超音波",
+                "index": "1"
+            },
+            "甲状腺超音波": {
+                "label": "甲状腺超音波",
+                "index": "2"
+            }
+        },
+        "defaultValue": ""
+    },
+    "Zenjitsu1": {
+        "type": "DROP_DOWN",
+        "code": "Zenjitsu1",
+        "label": "前日(当日)入院",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "当日入院": {
+                "label": "当日入院",
+                "index": "1"
+            },
+            "前日入院": {
+                "label": "前日入院",
+                "index": "0"
+            }
+        },
+        "defaultValue": ""
+    },
+    "検査項目1": {
+        "type": "DROP_DOWN",
+        "code": "検査項目1",
+        "label": "項目",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "ポータブルレントゲン": {
+                "label": "ポータブルレントゲン",
+                "index": "15"
+            },
+            "SPO2検査": {
+                "label": "SPO2検査",
+                "index": "19"
+            },
+            "各種超音波外来": {
+                "label": "各種超音波外来",
+                "index": "16"
+            },
+            "ABI": {
+                "label": "ABI",
+                "index": "8"
+            },
+            "簡易PSG": {
+                "label": "簡易PSG",
+                "index": "20"
+            },
+            "ワクチン": {
+                "label": "ワクチン",
+                "index": "23"
+            },
+            "コロナ_PCR検査": {
+                "label": "コロナ_PCR検査",
+                "index": "0"
+            },
+            "発熱外来": {
+                "label": "発熱外来",
+                "index": "12"
+            },
+            "骨密度": {
+                "label": "骨密度",
+                "index": "29"
+            },
+            "IC": {
+                "label": "IC",
+                "index": "9"
+            },
+            "各種健診": {
+                "label": "各種健診",
+                "index": "22"
+            },
+            "コロナ_ワクチン3回目": {
+                "label": "コロナ_ワクチン3回目",
+                "index": "6"
+            },
+            "コロナ・インフルエンザ_抗原同時検査": {
+                "label": "コロナ・インフルエンザ_抗原同時検査",
+                "index": "1"
+            },
+            "コロナ_ワクチン2回目": {
+                "label": "コロナ_ワクチン2回目",
+                "index": "5"
+            },
+            "コロナ_ワクチン1回目": {
+                "label": "コロナ_ワクチン1回目",
+                "index": "4"
+            },
+            "外来診察": {
+                "label": "外来診察",
+                "index": "11"
+            },
+            "心電図": {
+                "label": "心電図",
+                "index": "7"
+            },
+            "上下部内視鏡検査": {
+                "label": "上下部内視鏡検査",
+                "index": "18"
+            },
+            "レーザー脱毛": {
+                "label": "レーザー脱毛",
+                "index": "27"
+            },
+            "インフルエンザワクチン": {
+                "label": "インフルエンザワクチン",
+                "index": "24"
+            },
+            "カプセル内視鏡": {
+                "label": "カプセル内視鏡",
+                "index": "26"
+            },
+            "尿素呼気試験": {
+                "label": "尿素呼気試験",
+                "index": "25"
+            },
+            "CT": {
+                "label": "CT",
+                "index": "13"
+            },
+            "インフルエンザ_抗原検査": {
+                "label": "インフルエンザ_抗原検査",
+                "index": "3"
+            },
+            "ホルター心電図": {
+                "label": "ホルター心電図",
+                "index": "21"
+            },
+            "コロナ_抗原検査": {
+                "label": "コロナ_抗原検査",
+                "index": "2"
+            },
+            "単純撮影": {
+                "label": "単純撮影",
+                "index": "14"
+            },
+            "胃バリウム": {
+                "label": "胃バリウム",
+                "index": "28"
+            },
+            "栄養指導": {
+                "label": "栄養指導",
+                "index": "10"
+            },
+            "心臓超音波外来": {
+                "label": "心臓超音波外来",
+                "index": "17"
+            }
+        },
+        "defaultValue": ""
+    },
+    "並び順": {
+        "type": "DROP_DOWN",
+        "code": "並び順",
+        "label": "並び順",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "患者名順": {
+                "label": "患者名順",
+                "index": "0"
+            },
+            "病室順": {
+                "label": "病室順",
+                "index": "2"
+            },
+            "入院日時順": {
+                "label": "入院日時順",
+                "index": "1"
+            }
+        },
+        "defaultValue": ""
+    },
+    "検査結果": {
+        "type": "DROP_DOWN",
+        "code": "検査結果",
+        "label": "検査結果",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "陰性": {
+                "label": "陰性",
+                "index": "1"
+            },
+            "陽性": {
+                "label": "陽性",
+                "index": "0"
+            },
+            "実施できなかった": {
+                "label": "実施できなかった",
+                "index": "2"
+            }
+        },
+        "defaultValue": ""
+    },
+    "連絡先_氏名": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "連絡先_氏名",
+        "label": "連絡先_氏名",
+        "noLabel": false,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": ""
+    },
+    "check_cost": {
+        "type": "CHECK_BOX",
+        "code": "check_cost",
+        "label": "コスト入力",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "済": {
+                "label": "済",
+                "index": "0"
+            }
+        },
+        "defaultValue": [],
+        "align": "HORIZONTAL"
+    },
+    "予約表タイトル1": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "予約表タイトル1",
+        "label": "予約表タイトル1",
+        "noLabel": true,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": ""
+    },
+    "予約表タイトル2": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "予約表タイトル2",
+        "label": "予約表タイトル2",
+        "noLabel": true,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": ""
+    },
+    "作成日時": {
+        "type": "CREATED_TIME",
+        "code": "作成日時",
+        "label": "作成日時",
+        "noLabel": false
+    },
+    "患者ID検索_外来用": {
+        "type": "NUMBER",
+        "code": "患者ID検索_外来用",
+        "label": "患者ID検索 (外来)",
+        "noLabel": false,
+        "required": false,
+        "lookup": {
+            "relatedApp": {
+                "app": "242",
+                "code": ""
+            },
+            "relatedKeyField": "Pt_ID",
+            "fieldMappings": [
+                {
+                    "field": "meiboアプリID_Auto_患者IDサーチ",
+                    "relatedField": "レコード番号"
+                }
+            ],
+            "lookupPickerFields": [
+                "Pt_ID",
+                "Pt_Name",
+                "Pt_Kana",
+                "Pt_Birthday"
+            ],
+            "filterCond": "",
+            "sort": "レコード番号 desc"
+        }
+    },
+    "Contract_lookup": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "Contract_lookup",
+        "label": "契約検索by 患者ID",
+        "noLabel": false,
+        "required": false,
+        "lookup": {
+            "relatedApp": {
+                "app": "259",
+                "code": ""
+            },
+            "relatedKeyField": "Pt_ID",
+            "fieldMappings": [
+                {
+                    "field": "Contract_ID",
+                    "relatedField": "レコード番号"
+                },
+                {
+                    "field": "Contract_Title",
+                    "relatedField": "Contract_Title"
+                },
+                {
+                    "field": "Number_of_reservation",
+                    "relatedField": "Number_of_reservation"
+                }
+            ],
+            "lookupPickerFields": [
+                "Pt_name",
+                "Contract_day",
+                "Basic_plan",
+                "L_parts",
+                "S_parts",
+                "Choice_of_number",
+                "Number_of_reservation",
+                "Number_of_remaining"
+            ],
+            "filterCond": "Number_of_remaining != \"0\"",
+            "sort": "レコード番号 desc"
+        }
+    },
+    "胃_大腸カメラ": {
+        "type": "DROP_DOWN",
+        "code": "胃_大腸カメラ",
+        "label": "胃・大腸カメラ？",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "大腸カメラも続けて予約": {
+                "label": "大腸カメラも続けて予約",
+                "index": "1"
+            },
+            "胃カメラのみ予約": {
+                "label": "胃カメラのみ予約",
+                "index": "0"
+            }
+        },
+        "defaultValue": ""
+    },
+    "Age_Cor2_Nyuin": {
+        "type": "NUMBER",
+        "code": "Age_Cor2_Nyuin",
+        "label": "年齢_入院用",
+        "noLabel": false,
+        "required": false,
+        "minValue": "",
+        "maxValue": "",
+        "digit": false,
+        "unique": false,
+        "defaultValue": "",
+        "displayScale": "",
+        "unit": "歳",
+        "unitPosition": "AFTER"
+    },
+    "実施日": {
+        "type": "DATE",
+        "code": "実施日",
+        "label": "実施日",
+        "noLabel": false,
+        "required": false,
+        "unique": false,
+        "defaultValue": "",
+        "defaultNowValue": false
+    },
+    "更新者": {
+        "type": "MODIFIER",
+        "code": "更新者",
+        "label": "更新者",
+        "noLabel": false
+    },
+    "SPO2": {
+        "type": "NUMBER",
+        "code": "SPO2",
+        "label": "SPO2",
+        "noLabel": false,
+        "required": false,
+        "minValue": "0",
+        "maxValue": "100",
+        "digit": false,
+        "unique": false,
+        "defaultValue": "",
+        "displayScale": "",
+        "unit": "",
+        "unitPosition": "BEFORE"
+    },
+    "期間1": {
+        "type": "DATE",
+        "code": "期間1",
+        "label": "期間1",
+        "noLabel": true,
+        "required": false,
+        "unique": false,
+        "defaultValue": "",
+        "defaultNowValue": false
+    },
+    "概要_2": {
+        "type": "MULTI_LINE_TEXT",
+        "code": "概要_2",
+        "label": "概要",
+        "noLabel": true,
+        "required": false,
+        "defaultValue": ""
+    },
+    "入退院アプリID_Auto": {
+        "type": "NUMBER",
+        "code": "入退院アプリID_Auto",
+        "label": "入退院アプリID(自動入力)",
+        "noLabel": false,
+        "required": false,
+        "minValue": "",
+        "maxValue": "",
+        "digit": false,
+        "unique": false,
+        "defaultValue": "",
+        "displayScale": "",
+        "unit": "",
+        "unitPosition": "BEFORE"
+    },
+    "期間2": {
+        "type": "DATE",
+        "code": "期間2",
+        "label": "期間2",
+        "noLabel": true,
+        "required": false,
+        "unique": false,
+        "defaultValue": "",
+        "defaultNowValue": false
+    },
+    "アポの取り直し": {
+        "type": "CHECK_BOX",
+        "code": "アポの取り直し",
+        "label": "アポの取り直し",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "済": {
+                "label": "済",
+                "index": "0"
+            }
+        },
+        "defaultValue": [],
+        "align": "HORIZONTAL"
+    },
+    "体重": {
+        "type": "NUMBER",
+        "code": "体重",
+        "label": "体重",
+        "noLabel": false,
+        "required": false,
+        "minValue": "",
+        "maxValue": "",
+        "digit": false,
+        "unique": false,
+        "defaultValue": "",
+        "displayScale": "",
+        "unit": "kg",
+        "unitPosition": "AFTER"
+    },
+    "ShijiDr": {
+        "type": "USER_SELECT",
+        "code": "ShijiDr",
+        "label": "対応した医師",
+        "noLabel": false,
+        "required": false,
+        "entities": [],
+        "defaultValue": []
+    },
+    "BirthDay_Cor_Nyuin": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "BirthDay_Cor_Nyuin",
+        "label": "生年月日_入院用",
+        "noLabel": false,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": ""
+    },
+    "事由_詳細": {
+        "type": "MULTI_LINE_TEXT",
+        "code": "事由_詳細",
+        "label": "事由_その他",
+        "noLabel": false,
+        "required": false,
+        "defaultValue": ""
+    },
+    "内容": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "内容",
+        "label": "内容",
+        "noLabel": false,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": ""
+    },
+    "Name_Kanji_Cor_Gairai": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "Name_Kanji_Cor_Gairai",
+        "label": "氏名_外来用",
+        "noLabel": false,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": ""
+    },
+    "カナ検索_外来用": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "カナ検索_外来用",
+        "label": "カナ検索 (外来)",
+        "noLabel": false,
+        "required": false,
+        "lookup": {
+            "relatedApp": {
+                "app": "242",
+                "code": ""
+            },
+            "relatedKeyField": "Pt_Kana",
+            "fieldMappings": [
+                {
+                    "field": "meiboアプリID_Auto",
+                    "relatedField": "レコード番号"
+                }
+            ],
+            "lookupPickerFields": [
+                "Pt_ID",
+                "Pt_Name",
+                "Pt_Kana",
+                "Pt_Birthday"
+            ],
+            "filterCond": "",
+            "sort": "レコード番号 desc"
+        }
+    },
+    "MRSO": {
+        "type": "CHECK_BOX",
+        "code": "MRSO",
+        "label": "MRSO",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "MRSO": {
+                "label": "MRSO",
+                "index": "0"
+            }
+        },
+        "defaultValue": [],
+        "align": "HORIZONTAL"
+    },
+    "病名": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "病名",
+        "label": "病名",
+        "noLabel": false,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": ""
+    },
+    "ベネフィットワンの項目": {
+        "type": "DROP_DOWN",
+        "code": "ベネフィットワンの項目",
+        "label": "ベネフィットワンの項目",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "ハピルス生活習慣病健診B1": {
+                "label": "ハピルス生活習慣病健診B1",
+                "index": "6"
+            },
+            "ハピルス生活習慣病健診A2": {
+                "label": "ハピルス生活習慣病健診A2",
+                "index": "5"
+            },
+            "ハピルス生活習慣病健診A1": {
+                "label": "ハピルス生活習慣病健診A1",
+                "index": "4"
+            },
+            "ハピルス生活習慣病健診B2": {
+                "label": "ハピルス生活習慣病健診B2",
+                "index": "7"
+            },
+            "ハピルス法定健診C": {
+                "label": "ハピルス法定健診C",
+                "index": "3"
+            },
+            "ハピルス法定健診A": {
+                "label": "ハピルス法定健診A",
+                "index": "1"
+            },
+            "ハピルス法定健診B": {
+                "label": "ハピルス法定健診B",
+                "index": "2"
+            },
+            "ハピルス特定健診": {
+                "label": "ハピルス特定健診",
+                "index": "0"
+            },
+            "ハピルス生活習慣病健診C": {
+                "label": "ハピルス生活習慣病健診C",
+                "index": "8"
+            }
+        },
+        "defaultValue": ""
+    },
+    "検査リスト": {
+        "type": "SUBTABLE",
+        "code": "検査リスト",
+        "noLabel": false,
+        "label": "検査リスト",
+        "fields": {
+            "性別_list": {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "性別_list",
+                "label": "性別",
+                "noLabel": false,
+                "required": false,
+                "minLength": "",
+                "maxLength": "",
+                "expression": "",
+                "hideExpression": false,
+                "unique": false,
+                "defaultValue": ""
+            },
+            "退院日時_list": {
+                "type": "DATETIME",
+                "code": "退院日時_list",
+                "label": "退院日時",
+                "noLabel": false,
+                "required": false,
+                "unique": false,
+                "defaultValue": "",
+                "defaultNowValue": false
+            },
+            "患者ID_list": {
+                "type": "NUMBER",
+                "code": "患者ID_list",
+                "label": "患者ID",
+                "noLabel": false,
+                "required": false,
+                "minValue": "",
+                "maxValue": "",
+                "digit": false,
+                "unique": false,
+                "defaultValue": "",
+                "displayScale": "",
+                "unit": "",
+                "unitPosition": "BEFORE"
+            },
+            "年齢_list": {
+                "type": "NUMBER",
+                "code": "年齢_list",
+                "label": "年齢",
+                "noLabel": false,
+                "required": false,
+                "minValue": "",
+                "maxValue": "",
+                "digit": false,
+                "unique": false,
+                "defaultValue": "",
+                "displayScale": "",
+                "unit": "",
+                "unitPosition": "BEFORE"
+            },
+            "入院日時_list": {
+                "type": "DATETIME",
+                "code": "入院日時_list",
+                "label": "入院日時",
+                "noLabel": false,
+                "required": false,
+                "unique": false,
+                "defaultValue": "",
+                "defaultNowValue": false
+            },
+            "検査追加日_list": {
+                "type": "DATE",
+                "code": "検査追加日_list",
+                "label": "検査追加日",
+                "noLabel": false,
+                "required": false,
+                "unique": false,
+                "defaultValue": "",
+                "defaultNowValue": false
+            },
+            "検査結果_list": {
+                "type": "DROP_DOWN",
+                "code": "検査結果_list",
+                "label": "結果",
+                "noLabel": false,
+                "required": false,
+                "options": {
+                    "陰性": {
+                        "label": "陰性",
+                        "index": "1"
+                    },
+                    "陽性": {
+                        "label": "陽性",
+                        "index": "0"
+                    },
+                    "実施できなかった": {
+                        "label": "実施できなかった",
+                        "index": "2"
+                    }
+                },
+                "defaultValue": ""
+            },
+            "生年月日_list": {
+                "type": "DATE",
+                "code": "生年月日_list",
+                "label": "生年月日",
+                "noLabel": false,
+                "required": false,
+                "unique": false,
+                "defaultValue": "",
+                "defaultNowValue": false
+            },
+            "氏名_list": {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "氏名_list",
+                "label": "氏名",
+                "noLabel": false,
+                "required": false,
+                "minLength": "",
+                "maxLength": "",
+                "expression": "",
+                "hideExpression": false,
+                "unique": false,
+                "defaultValue": ""
+            },
+            "検査日_list": {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "検査日_list",
+                "label": "検査日",
+                "noLabel": false,
+                "required": false,
+                "minLength": "",
+                "maxLength": "",
+                "expression": "",
+                "hideExpression": false,
+                "unique": false,
+                "defaultValue": ""
+            },
+            "入退院アプリID_list": {
+                "type": "NUMBER",
+                "code": "入退院アプリID_list",
+                "label": "入退院ID",
+                "noLabel": false,
+                "required": false,
+                "minValue": "",
+                "maxValue": "",
+                "digit": false,
+                "unique": false,
+                "defaultValue": "",
+                "displayScale": "",
+                "unit": "",
+                "unitPosition": "BEFORE"
+            },
+            "病室_list": {
+                "type": "NUMBER",
+                "code": "病室_list",
+                "label": "病室",
+                "noLabel": false,
+                "required": false,
+                "minValue": "",
+                "maxValue": "",
+                "digit": false,
+                "unique": false,
+                "defaultValue": "",
+                "displayScale": "",
+                "unit": "",
+                "unitPosition": "BEFORE"
+            },
+            "カナ_list": {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "カナ_list",
+                "label": "カナ",
+                "noLabel": false,
+                "required": false,
+                "minLength": "",
+                "maxLength": "",
+                "expression": "",
+                "hideExpression": false,
+                "unique": false,
+                "defaultValue": ""
+            }
+        }
+    },
+    "BirthDay_Cor": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "BirthDay_Cor",
+        "label": "生年月日",
+        "noLabel": false,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": ""
+    },
+    "回診時": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "回診時",
+        "label": "回診時",
+        "noLabel": true,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": ""
+    },
+    "Name_Kanji_Cor": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "Name_Kanji_Cor",
+        "label": "氏名",
+        "noLabel": false,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": ""
+    },
+    "門真市の項目": {
+        "type": "MULTI_SELECT",
+        "code": "門真市の項目",
+        "label": "門真市の項目",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "肺がん健診": {
+                "label": "肺がん健診",
+                "index": "2"
+            },
+            "一般健診": {
+                "label": "一般健診",
+                "index": "5"
+            },
+            "大腸がん健診": {
+                "label": "大腸がん健診",
+                "index": "3"
+            },
+            "肝炎ウイルス健診": {
+                "label": "肝炎ウイルス健診",
+                "index": "4"
+            },
+            "特定健診": {
+                "label": "特定健診",
+                "index": "0"
+            },
+            "胃がん健診": {
+                "label": "胃がん健診",
+                "index": "1"
+            }
+        },
+        "defaultValue": []
+    },
+    "CTの項目": {
+        "type": "DROP_DOWN",
+        "code": "CTの項目",
+        "label": "CTの項目",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "頭部CT": {
+                "label": "頭部CT",
+                "index": "0"
+            },
+            "胸部CT": {
+                "label": "胸部CT",
+                "index": "1"
+            },
+            "腹部CT": {
+                "label": "腹部CT",
+                "index": "2"
+            },
+            "胸腹部CT": {
+                "label": "胸腹部CT",
+                "index": "3"
+            },
+            "腹部造影CT": {
+                "label": "腹部造影CT",
+                "index": "5"
+            },
+            "頸〜腹部CT": {
+                "label": "頸〜腹部CT",
+                "index": "4"
+            }
+        },
+        "defaultValue": ""
+    },
+    "RoomNo_Cor": {
+        "type": "NUMBER",
+        "code": "RoomNo_Cor",
+        "label": "病室",
+        "noLabel": false,
+        "required": false,
+        "minValue": "",
+        "maxValue": "",
+        "digit": false,
+        "unique": false,
+        "defaultValue": "",
+        "displayScale": "",
+        "unit": "",
+        "unitPosition": "BEFORE"
+    },
+    "正幸会健診の項目": {
+        "type": "DROP_DOWN",
+        "code": "正幸会健診の項目",
+        "label": "正幸会健診の項目",
+        "noLabel": false,
+        "required": false,
+        "options": {
+            "雇入時の健康診断": {
+                "label": "雇入時の健康診断",
+                "index": "0"
+            },
+            "定期健康診断Ａ": {
+                "label": "定期健康診断Ａ",
+                "index": "1"
+            },
+            "人間ドック ぴったりプラン": {
+                "label": "人間ドック ぴったりプラン",
+                "index": "6"
+            },
+            "人間ドック かんどうプラン": {
+                "label": "人間ドック かんどうプラン",
+                "index": "7"
+            },
+            "風しん抗体検査(国の追加対策クーポン券事業)": {
+                "label": "風しん抗体検査(国の追加対策クーポン券事業)",
+                "index": "8"
+            },
+            "人間ドック あんしんプラン": {
+                "label": "人間ドック あんしんプラン",
+                "index": "4"
+            },
+            "大阪府貨物運送健康保険組合健診": {
+                "label": "大阪府貨物運送健康保険組合健診",
+                "index": "3"
+            },
+            "人間ドック おすすめプラン": {
+                "label": "人間ドック おすすめプラン",
+                "index": "5"
+            },
+            "問診のみの診断書": {
+                "label": "問診のみの診断書",
+                "index": "9"
+            },
+            "定期健康診断Ｂ": {
+                "label": "定期健康診断Ｂ",
+                "index": "2"
+            }
+        },
+        "defaultValue": ""
+    },
+    "Name_Kana_Cor_Gairai": {
+        "type": "SINGLE_LINE_TEXT",
+        "code": "Name_Kana_Cor_Gairai",
+        "label": "カナ_外来用",
+        "noLabel": false,
+        "required": false,
+        "minLength": "",
+        "maxLength": "",
+        "expression": "",
+        "hideExpression": false,
+        "unique": false,
+        "defaultValue": ""
+    }
+}

@@ -1,0 +1,1194 @@
+[
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "SPACER",
+                "elementId": "return_space",
+                "size": {
+                    "width": "117",
+                    "height": "49"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "予約表タイトル1",
+                "size": {
+                    "width": "541"
+                }
+            },
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "予約表タイトル2",
+                "size": {
+                    "width": "541"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "MULTI_LINE_TEXT",
+                "code": "概要",
+                "size": {
+                    "width": "541",
+                    "innerHeight": "125"
+                }
+            },
+            {
+                "type": "MULTI_LINE_TEXT",
+                "code": "概要_2",
+                "size": {
+                    "width": "541",
+                    "innerHeight": "125"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "MULTI_LINE_TEXT",
+                "code": "特記事項_印刷用1",
+                "size": {
+                    "width": "541",
+                    "innerHeight": "91"
+                }
+            },
+            {
+                "type": "MULTI_LINE_TEXT",
+                "code": "特記事項_印刷用2",
+                "size": {
+                    "width": "541",
+                    "innerHeight": "91"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "病院名1",
+                "size": {
+                    "width": "541"
+                }
+            },
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "病院名2",
+                "size": {
+                    "width": "541"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "FILE",
+                "code": "QR_image",
+                "size": {
+                    "width": "207"
+                }
+            },
+            {
+                "type": "SPACER",
+                "elementId": "QR_space",
+                "size": {
+                    "width": "117",
+                    "height": "66"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "SPACER",
+                "elementId": "qr_space_1",
+                "size": {
+                    "width": "125",
+                    "height": "66"
+                }
+            },
+            {
+                "type": "SPACER",
+                "elementId": "qr_space_2",
+                "size": {
+                    "width": "125",
+                    "height": "66"
+                }
+            },
+            {
+                "type": "SPACER",
+                "elementId": "qr_space_3",
+                "size": {
+                    "width": "125",
+                    "height": "66"
+                }
+            },
+            {
+                "type": "SPACER",
+                "elementId": "qr_space_4",
+                "size": {
+                    "width": "125",
+                    "height": "66"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "SPACER",
+                "elementId": "QR_text_1",
+                "size": {
+                    "width": "117",
+                    "height": "66"
+                }
+            },
+            {
+                "type": "SPACER",
+                "elementId": "QR_text_2",
+                "size": {
+                    "width": "117",
+                    "height": "66"
+                }
+            },
+            {
+                "type": "SPACER",
+                "elementId": "QR_text_3",
+                "size": {
+                    "width": "117",
+                    "height": "66"
+                }
+            },
+            {
+                "type": "SPACER",
+                "elementId": "QR_text_4",
+                "size": {
+                    "width": "117",
+                    "height": "66"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "HR",
+                "size": {
+                    "width": "1052"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "DROP_DOWN",
+                "code": "作成モード",
+                "size": {
+                    "width": "300"
+                }
+            },
+            {
+                "type": "DROP_DOWN",
+                "code": "外来or入院",
+                "size": {
+                    "width": "196"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "DROP_DOWN",
+                "code": "並び順",
+                "size": {
+                    "width": "220"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "タイトル",
+                "size": {
+                    "width": "550"
+                }
+            },
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "Status1",
+                "size": {
+                    "width": "190"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "HR",
+                "size": {
+                    "width": "749"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "カナ検索",
+                "size": {
+                    "width": "313"
+                }
+            },
+            {
+                "type": "NUMBER",
+                "code": "入退院アプリID_Auto",
+                "size": {
+                    "width": "190"
+                }
+            },
+            {
+                "type": "NUMBER",
+                "code": "患者ID検索",
+                "size": {
+                    "width": "313"
+                }
+            },
+            {
+                "type": "NUMBER",
+                "code": "入退院アプリID_Auto_患者IDサーチ",
+                "size": {
+                    "width": "299"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "NUMBER",
+                "code": "IDルックアップ",
+                "size": {
+                    "width": "246"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "NUMBER",
+                "code": "ID_Cor_Nyuin",
+                "size": {
+                    "width": "120"
+                }
+            },
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "Name_Kanji_Cor_Nyuin",
+                "size": {
+                    "width": "190"
+                }
+            },
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "Name_Kana_Cor_Nyuin",
+                "size": {
+                    "width": "190"
+                }
+            },
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "Sex_Cor_Nyuin",
+                "size": {
+                    "width": "115"
+                }
+            },
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "BirthDay_Cor_Nyuin",
+                "size": {
+                    "width": "127"
+                }
+            },
+            {
+                "type": "NUMBER",
+                "code": "Age_Cor2_Nyuin",
+                "size": {
+                    "width": "115"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "カナ検索_外来用",
+                "size": {
+                    "width": "246"
+                }
+            },
+            {
+                "type": "NUMBER",
+                "code": "meiboアプリID_Auto",
+                "size": {
+                    "width": "190"
+                }
+            },
+            {
+                "type": "NUMBER",
+                "code": "患者ID検索_外来用",
+                "size": {
+                    "width": "246"
+                }
+            },
+            {
+                "type": "NUMBER",
+                "code": "meiboアプリID_Auto_患者IDサーチ",
+                "size": {
+                    "width": "299"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "NUMBER",
+                "code": "IDルックアップ_外来用",
+                "size": {
+                    "width": "246"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "NUMBER",
+                "code": "ID_Cor_Gairai",
+                "size": {
+                    "width": "120"
+                }
+            },
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "Name_Kanji_Cor_Gairai",
+                "size": {
+                    "width": "190"
+                }
+            },
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "Name_Kana_Cor_Gairai",
+                "size": {
+                    "width": "190"
+                }
+            },
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "Sex_Cor_Gairai",
+                "size": {
+                    "width": "115"
+                }
+            },
+            {
+                "type": "DATE",
+                "code": "BirthDay_Cor_Gairai",
+                "size": {
+                    "width": "143"
+                }
+            },
+            {
+                "type": "NUMBER",
+                "code": "Age_Cor2_Gairai",
+                "size": {
+                    "width": "115"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "NUMBER",
+                "code": "ID_Cor",
+                "size": {
+                    "width": "120"
+                }
+            },
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "Name_Kanji_Cor",
+                "size": {
+                    "width": "190"
+                }
+            },
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "Name_Kana_Cor",
+                "size": {
+                    "width": "190"
+                }
+            },
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "Sex_Cor",
+                "size": {
+                    "width": "60"
+                }
+            },
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "BirthDay_Cor",
+                "size": {
+                    "width": "127"
+                }
+            },
+            {
+                "type": "NUMBER",
+                "code": "Age_Cor2",
+                "size": {
+                    "width": "90"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "NUMBER",
+                "code": "RoomNo_Cor",
+                "size": {
+                    "width": "111"
+                }
+            },
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "病名",
+                "size": {
+                    "width": "193"
+                }
+            },
+            {
+                "type": "NUMBER",
+                "code": "身長",
+                "size": {
+                    "width": "108"
+                }
+            },
+            {
+                "type": "NUMBER",
+                "code": "体重",
+                "size": {
+                    "width": "108"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "DATETIME",
+                "code": "InDay1",
+                "size": {
+                    "width": "196"
+                }
+            },
+            {
+                "type": "DATETIME",
+                "code": "OutDay1",
+                "size": {
+                    "width": "196"
+                }
+            },
+            {
+                "type": "DROP_DOWN",
+                "code": "Zenjitsu1",
+                "size": {
+                    "width": "196"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "HR",
+                "size": {
+                    "width": "760"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "DROP_DOWN",
+                "code": "検査項目1",
+                "size": {
+                    "width": "276"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "DROP_DOWN",
+                "code": "外来診察の項目",
+                "size": {
+                    "width": "196"
+                }
+            },
+            {
+                "type": "DROP_DOWN",
+                "code": "内視鏡の項目",
+                "size": {
+                    "width": "196"
+                }
+            },
+            {
+                "type": "DROP_DOWN",
+                "code": "CTの項目",
+                "size": {
+                    "width": "196"
+                }
+            },
+            {
+                "type": "DROP_DOWN",
+                "code": "超音波の項目",
+                "size": {
+                    "width": "196"
+                }
+            },
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "内容",
+                "size": {
+                    "width": "193"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "DROP_DOWN",
+                "code": "健診の項目",
+                "size": {
+                    "width": "196"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "DROP_DOWN",
+                "code": "胃_大腸カメラ",
+                "size": {
+                    "width": "196"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "DROP_DOWN",
+                "code": "正幸会健診の項目",
+                "size": {
+                    "width": "331"
+                }
+            },
+            {
+                "type": "CHECK_BOX",
+                "code": "MRSO",
+                "size": {
+                    "width": "253"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "DROP_DOWN",
+                "code": "ベネフィットワンの項目",
+                "size": {
+                    "width": "331"
+                }
+            },
+            {
+                "type": "DROP_DOWN",
+                "code": "ウェルネスの項目",
+                "size": {
+                    "width": "312"
+                }
+            },
+            {
+                "type": "DROP_DOWN",
+                "code": "イーウェルの項目",
+                "size": {
+                    "width": "305"
+                }
+            },
+            {
+                "type": "MULTI_SELECT",
+                "code": "門真市の項目",
+                "size": {
+                    "width": "197"
+                }
+            },
+            {
+                "type": "DROP_DOWN",
+                "code": "協会けんぽの項目",
+                "size": {
+                    "width": "241"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "DROP_DOWN",
+                "code": "検査結果の通知方法",
+                "size": {
+                    "width": "196"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "SPACER",
+                "elementId": "Dropdown_Space1",
+                "size": {
+                    "width": "275",
+                    "height": "49"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "回診時",
+                "size": {
+                    "width": "94"
+                }
+            },
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "連絡先_氏名",
+                "size": {
+                    "width": "250"
+                }
+            },
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "連絡先_Tel",
+                "size": {
+                    "width": "193"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "DATE",
+                "code": "実施日",
+                "size": {
+                    "width": "117"
+                }
+            },
+            {
+                "type": "TIME",
+                "code": "開始時刻",
+                "size": {
+                    "width": "101"
+                }
+            },
+            {
+                "type": "TIME",
+                "code": "終了時刻",
+                "size": {
+                    "width": "101"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "SPACER",
+                "elementId": "Dropdown_Space2",
+                "size": {
+                    "width": "275",
+                    "height": "49"
+                }
+            },
+            {
+                "type": "NUMBER",
+                "code": "予約枠ID",
+                "size": {
+                    "width": "193"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "Contract_lookup",
+                "size": {
+                    "width": "246"
+                }
+            },
+            {
+                "type": "NUMBER",
+                "code": "Contract_ID",
+                "size": {
+                    "width": "193"
+                }
+            },
+            {
+                "type": "NUMBER",
+                "code": "Number_of_reservation",
+                "size": {
+                    "width": "193"
+                }
+            },
+            {
+                "type": "CALC",
+                "code": "Number_of_reservation_new",
+                "size": {
+                    "width": "193"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "Contract_Title",
+                "size": {
+                    "width": "755"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "DROP_DOWN",
+                "code": "事由",
+                "size": {
+                    "width": "196"
+                }
+            },
+            {
+                "type": "MULTI_LINE_TEXT",
+                "code": "事由_詳細",
+                "size": {
+                    "width": "315",
+                    "innerHeight": "125"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "MULTI_LINE_TEXT",
+                "code": "IC後フィードバック",
+                "size": {
+                    "width": "315",
+                    "innerHeight": "125"
+                }
+            },
+            {
+                "type": "USER_SELECT",
+                "code": "ShijiDr",
+                "size": {
+                    "width": "344"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "DROP_DOWN",
+                "code": "検査結果",
+                "size": {
+                    "width": "200"
+                }
+            },
+            {
+                "type": "DROP_DOWN",
+                "code": "検査結果_コロナインフル同時検査",
+                "size": {
+                    "width": "380"
+                }
+            },
+            {
+                "type": "DROP_DOWN",
+                "code": "実施状況",
+                "size": {
+                    "width": "160"
+                }
+            },
+            {
+                "type": "CHECK_BOX",
+                "code": "check_cost",
+                "size": {
+                    "width": "106"
+                }
+            },
+            {
+                "type": "CHECK_BOX",
+                "code": "アポの取り直し",
+                "size": {
+                    "width": "134"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "MULTI_SELECT",
+                "code": "特記事項_各種超音波外来",
+                "size": {
+                    "width": "624"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "MULTI_SELECT",
+                "code": "特記事項_尿素呼気試験",
+                "size": {
+                    "width": "624"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "MULTI_SELECT",
+                "code": "特記事項_上下部内視鏡検査",
+                "size": {
+                    "width": "300"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "MULTI_SELECT",
+                "code": "特記事項_CT",
+                "size": {
+                    "width": "494"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "MULTI_SELECT",
+                "code": "特記事項_発熱外来",
+                "size": {
+                    "width": "244"
+                }
+            },
+            {
+                "type": "NUMBER",
+                "code": "SPO2",
+                "size": {
+                    "width": "193"
+                }
+            },
+            {
+                "type": "FILE",
+                "code": "保険証_医療証",
+                "size": {
+                    "width": "207"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "MULTI_SELECT",
+                "code": "特記事項_協会けんぽ",
+                "size": {
+                    "width": "300"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "MULTI_LINE_TEXT",
+                "code": "備考",
+                "size": {
+                    "width": "438",
+                    "innerHeight": "90"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "DROP_DOWN",
+                "code": "検査項目_一括",
+                "size": {
+                    "width": "196"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "DROP_DOWN",
+                "code": "検査年",
+                "size": {
+                    "width": "120"
+                }
+            },
+            {
+                "type": "DROP_DOWN",
+                "code": "検査月",
+                "size": {
+                    "width": "120"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "DATE",
+                "code": "期間1",
+                "size": {
+                    "width": "117"
+                }
+            },
+            {
+                "type": "LABEL",
+                "label": "<div><font size=\"4\">〜</font></div>",
+                "size": {
+                    "width": "70"
+                }
+            },
+            {
+                "type": "DATE",
+                "code": "期間2",
+                "size": {
+                    "width": "117"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "SPACER",
+                "elementId": "Get_Button_space",
+                "size": {
+                    "width": "117",
+                    "height": "66"
+                }
+            }
+        ]
+    },
+    {
+        "type": "SUBTABLE",
+        "code": "検査リスト",
+        "fields": [
+            {
+                "type": "NUMBER",
+                "code": "入退院アプリID_list",
+                "size": {
+                    "width": "98"
+                }
+            },
+            {
+                "type": "DATETIME",
+                "code": "入院日時_list",
+                "size": {
+                    "width": "196"
+                }
+            },
+            {
+                "type": "DATETIME",
+                "code": "退院日時_list",
+                "size": {
+                    "width": "196"
+                }
+            },
+            {
+                "type": "NUMBER",
+                "code": "病室_list",
+                "size": {
+                    "width": "70"
+                }
+            },
+            {
+                "type": "NUMBER",
+                "code": "患者ID_list",
+                "size": {
+                    "width": "84"
+                }
+            },
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "氏名_list",
+                "size": {
+                    "width": "110"
+                }
+            },
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "カナ_list",
+                "size": {
+                    "width": "130"
+                }
+            },
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "性別_list",
+                "size": {
+                    "width": "68"
+                }
+            },
+            {
+                "type": "DATE",
+                "code": "生年月日_list",
+                "size": {
+                    "width": "117"
+                }
+            },
+            {
+                "type": "NUMBER",
+                "code": "年齢_list",
+                "size": {
+                    "width": "68"
+                }
+            },
+            {
+                "type": "SINGLE_LINE_TEXT",
+                "code": "検査日_list",
+                "size": {
+                    "width": "210"
+                }
+            },
+            {
+                "type": "DATE",
+                "code": "検査追加日_list",
+                "size": {
+                    "width": "117"
+                }
+            },
+            {
+                "type": "DROP_DOWN",
+                "code": "検査結果_list",
+                "size": {
+                    "width": "116"
+                }
+            }
+        ]
+    },
+    {
+        "type": "ROW",
+        "fields": [
+            {
+                "type": "REFERENCE_TABLE",
+                "code": "この患者の今後の検査一覧"
+            }
+        ]
+    }
+]
